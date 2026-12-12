@@ -2,7 +2,7 @@
 
 Proyecto creado por Efrén C.D. Mas información en [http:www.jameo.net](http://www.jameo.net).
 
-[Explorar el volcán](https://volcan-xr.pages.dev/)
+**El proyecto está disponible en [volcan.jameo.net](https://volcan.jameo.net/).**
 
 Volcan WebXR es un proyecto de experimentación con WebXR y Three.js. Explora cómo cambia la percepción de la escala al pasar de una maqueta sobre tu mesa a estar al pie del mismo volcán en un entorno virtual.
 
