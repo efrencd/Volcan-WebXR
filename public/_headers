@@ -1,0 +1,5 @@
+/*
+  Permissions-Policy: xr-spatial-tracking=(self)
+
+/media/volcan.glb
+  Content-Type: model/gltf-binary

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <title>Volcán XR</title>
+  <link rel="icon" href="/favicon.webp" type="image/webp">
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <header><span class="mark" aria-hidden="true"></span>Volcán XR</header>
+  <main>
+    <div class="hero">
+      <section class="intro">
+        <h1>Volcán</h1>
+        <p>Explora el exterior y el interior en 3D.</p>
+        <button class="primary" data-ar disabled>Ver en realidad mixta</button>
+        <p id="status" role="status"></p>
+        <small class="credit"><span>Proyecto creado por Efrén C.D.</span> <span>Mas información en <a href="http://www.jameo.net" target="_blank" rel="noopener noreferrer">http:www.jameo.net</a></span></small>
+      </section>
+      <section class="viewer" aria-label="Visor 3D del volcán">
+        <img id="viewer-fallback" src="/media/exterior.webp" alt="">
+        <div id="canvas"></div>
+        <button class="tool reset" id="reset" type="button" aria-label="Restablecer vista" title="Restablecer vista">
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="m12 7 4-4 4 4m5 5 4 4-4 4m-5 5-4 4-4-4m-5-5-4-4 4-4"/></svg>
+        </button>
+        <div class="tools">
+          <button class="tool" id="pan" type="button" aria-label="Desplazar vista" aria-pressed="false" title="Desplazar vista · Ctrl + arrastrar o botón central">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M2 12h20M9 5l3-3 3 3m0 14-3 3-3-3M5 9l-3 3 3 3m14-6 3 3-3 3"/></svg>
+          </button>
+          <button class="tool" data-action="sound" aria-label="Activar sonido" title="Activar sonido" disabled>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path class="waves" d="M16 8q4 4 0 8m3-11q7 7 0 14"/><path class="muted" d="m16 9 6 6m0-6-6 6"/></svg>
+          </button>
+          <button class="tool" data-ar disabled aria-label="Ver en realidad mixta" title="Realidad mixta">
+            <svg viewBox="0 0 26 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 6h14a5 5 0 0 1 5 5v2a5 5 0 0 1-5 5h-2c-2 0-3-4-5-4s-3 4-5 4H6a5 5 0 0 1-5-5v-2a5 5 0 0 1 5-5Z"/></svg>
+          </button>
+          <button class="tool" id="fullscreen" aria-label="Pantalla completa" title="Pantalla completa">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+          </button>
+        </div>
+        <div class="modes" role="group" aria-label="Vista del volcán">
+          <button data-mode="Exterior" aria-pressed="true">Exterior</button>
+          <button data-mode="Interior" aria-pressed="false">Interior</button>
+          <button data-action="eruption" disabled>Erupción</button>
+        </div>
+      </section>
+    </div>
+    <section class="gallery" aria-label="Imágenes del volcán">
+      <a href="/media/exterior.webp"><img src="/media/exterior.webp" width="1536" height="1024" alt="Vista aérea del cráter y las laderas de un volcán de basalto al atardecer"><strong>Exterior</strong></a>
+      <a href="/media/interior.webp"><img src="/media/interior.webp" width="1536" height="1024" alt="Corte del volcán con estratos de roca, conducto y cámara de magma"><strong>Interior</strong></a>
+    </section>
+  </main>
+  <div id="xr-overlay">
+    <p id="xr-status" role="status"></p>
+    <div class="xr-actions" aria-label="Controles de realidad mixta">
+      <button data-action="mode">Abrir</button>
+      <button data-action="eruption">Erupción</button>
+      <button data-action="smaller" aria-label="Reducir tamaño">−</button>
+      <button data-action="larger" aria-label="Ampliar tamaño">+</button>
+      <button data-action="sound">Silenciar</button>
+      <button data-action="relocate">Reubicar</button>
+      <button data-action="life">Tamaño real</button>
+      <button data-action="exit">Salir</button>
+    </div>
+  </div>
+</body>
+</html>
