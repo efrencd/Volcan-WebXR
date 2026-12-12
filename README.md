@@ -4,7 +4,17 @@ Proyecto creado por Efrén C.D. Mas información en [http:www.jameo.net](http://
 
 [Explorar el volcán](https://volcan-xr.pages.dev/)
 
-Explora el exterior del volcán, abre un corte para ver la cámara magmática y activa una erupción. La experiencia usa Three.js y WebXR.
+Volcan WebXR es un proyecto de experimentación con WebXR y Three.js. Explora cómo cambia la percepción de la escala al pasar de una maqueta sobre tu mesa a estar al pie del mismo volcán en un entorno virtual.
+
+**Para disfrutar de la experiencia completa, abre el enlace en el navegador de unas Meta Quest o de otro visor de realidad virtual compatible con WebXR y realidad mixta.** También puedes explorar el modelo en 3D desde el ordenador o el móvil.
+
+## Características principales
+
+- **Realidad mixta.** Coloca el volcán en tu entorno, ajusta su tamaño y ábrelo para seguir el recorrido del magma desde la cámara magmática hasta el cráter.
+- **Erupciones variables.** Observa cómo cambia la intensidad de cada erupción y cómo la lava desciende por las laderas.
+- **Sonido espacial.** Acércate al cráter para escuchar el burbujeo de la lava.
+- **Manos y mandos.** Usa el panel flotante o lanza una onda de choque con la mano derecha para provocar una erupción.
+- **Modo Tamaño real.** Teletranspórtate desde la base hasta un punto desde el que puedas ver el volcán completo.
 
 ## Controles
 
